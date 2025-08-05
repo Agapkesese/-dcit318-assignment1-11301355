@@ -67,6 +67,43 @@ class TicketPriceCalculator
     }
 }
 
+class TriangleIdentifier
+{
+    public static void IdentifyTriangle()
+    {
+        Console.WriteLine("Enter the lengths of the three sides of the triangle:");
+        
+        Console.Write("Side 1: ");
+        bool s1Valid = int.TryParse(Console.ReadLine(), out int side1);
+
+        Console.Write("Side 2: ");
+        bool s2Valid = int.TryParse(Console.ReadLine(), out int side2);
+
+        Console.Write("Side 3: ");
+        bool s3Valid = int.TryParse(Console.ReadLine(), out int side3);
+
+        if (s1Valid && s2Valid && s3Valid && side1 > 0 && side2 > 0 && side3 > 0)
+        {
+            if (side1 == side2 && side2 == side3)
+            {
+                Console.WriteLine("The triangle is Equilateral.");
+            }
+            else if (side1 == side2 || side1 == side3 || side2 == side3)
+            {
+                Console.WriteLine("The triangle is Isosceles.");
+            }
+            else
+            {
+                Console.WriteLine("The triangle is Scalene.");
+            }
+        }
+        else
+        {
+            Console.WriteLine("Error: Please enter valid positive numbers for all sides.");
+        }
+    }
+}
+
 class Program
 {
     static void Main()
@@ -74,8 +111,9 @@ class Program
         Console.WriteLine("Choose an option:");
         Console.WriteLine("1. Grade Calculator");
         Console.WriteLine("2. Ticket Price Calculator");
-        Console.Write("Enter your choice (1 or 2): ");
-        
+        Console.WriteLine("3. Triangle Type Identifier");
+        Console.Write("Enter your choice (1, 2, or 3): ");
+
         string? choice = Console.ReadLine();
 
         switch (choice)
@@ -86,8 +124,11 @@ class Program
             case "2":
                 TicketPriceCalculator.CalculateTicketPrice();
                 break;
+            case "3":
+                TriangleIdentifier.IdentifyTriangle();
+                break;
             default:
-                Console.WriteLine("Invalid choice. Please enter 1 or 2.");
+                Console.WriteLine("Invalid choice. Please enter 1, 2, or 3.");
                 break;
         }
     }
