@@ -26,3 +26,4 @@ C:\Users\DCIT\Desktop\-dcit318-assignment1-11301355\DCIT\obj\Debug\net9.0\refint
 C:\Users\DCIT\Desktop\-dcit318-assignment1-11301355\DCIT\obj\Debug\net9.0\DCIT.pdb
 C:\Users\DCIT\Desktop\-dcit318-assignment1-11301355\DCIT\obj\Debug\net9.0\DCIT.genruntimeconfig.cache
 C:\Users\DCIT\Desktop\-dcit318-assignment1-11301355\DCIT\obj\Debug\net9.0\ref\DCIT.dll
+C:\Users\DCIT\Desktop\-dcit318-assignment1-11301355\DCIT\obj\Debug\net9.0\DCIT.sourcelink.json
